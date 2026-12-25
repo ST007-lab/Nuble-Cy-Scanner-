@@ -1,0 +1,6 @@
+{
+  "name": "NUBLE CY-SCANNER",
+  "description": "Website security assessment platform by NUBLIX TECH. Deterministic scanning engine, domain ownership verification, Gemini AI explanations, and PDF security reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
